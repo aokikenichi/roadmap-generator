@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 · 2026-12-27
+
+- Get Startedを参照型と自己完結型の2方式に整理。Codex設定例、Prompt全文コピー、日英の利用ガイドをページに追加。
+- Added two setup paths, inline guidance and prompt copying. The skill, prompts and five examples are unchanged.
+
 ## 1.0.0 · 2026-12-27
 
 - Roadmap Firstを共通化。初期画面では学習地図を広く表示し、解説・補助図・資料は選択時に表示。
